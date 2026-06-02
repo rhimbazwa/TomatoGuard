@@ -32,13 +32,16 @@ venv/
 env/
 ENV/
 
-# ML Models (large files - optional to include)
+# ML Models (large files - download separately)
 *.h5
 *.model
 *.pkl
 *.joblib
+*.keras
 
-# Dataset (large files - keep structure but ignore images)
+# Dataset (large files - download separately)
+Dataset.zip
+tomato_dataset.zip
 Dataset/train/*/*.JPG
 Dataset/train/*/*.jpg
 Dataset/train/*/*.png

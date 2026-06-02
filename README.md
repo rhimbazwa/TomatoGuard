@@ -55,6 +55,17 @@ TomatoGuard is a comprehensive web application that helps farmers identify tomat
 - MySQL 8.0+
 - Git
 
+### Important Note: Large Files
+Due to GitHub's file size limits, the following files are not included in this repository:
+- **ML Model Files** (*.h5, *.keras): ~111MB each
+- **Dataset Files** (Dataset.zip, tomato_dataset.zip): ~102MB each
+
+**To get the complete project:**
+1. Clone this repository for the code
+2. Contact the project maintainer for the ML models and datasets
+3. Place the model files in the project root directory
+4. Extract datasets to the `Dataset/` folder
+
 ### Backend Setup
 1. **Install Python dependencies:**
    ```bash
