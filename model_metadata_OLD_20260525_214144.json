@@ -1,0 +1,53 @@
+{
+  "class_names": [
+    "Other_Plants",
+    "Tomato___Bacterial_spot",
+    "Tomato___Early_blight",
+    "Tomato___Late_blight",
+    "Tomato___Leaf_Mold",
+    "Tomato___Septoria_leaf_spot",
+    "Tomato___healthy"
+  ],
+  "num_classes": 7,
+  "img_size": [
+    128,
+    128
+  ],
+  "disease_info": {
+    "Other_Plants": {
+      "description": "Not a tomato leaf. This system only accepts tomato plant images.",
+      "treatment": "Please upload a tomato leaf image.",
+      "prevention": "Only tomato leaf images are supported by this system."
+    },
+    "Tomato___Bacterial_spot": {
+      "description": "Tomato Bacterial spot detected on leaf.",
+      "treatment": "Apply appropriate fungicide/bactericide. Remove infected leaves.",
+      "prevention": "Use resistant varieties. Ensure good spacing and airflow."
+    },
+    "Tomato___Early_blight": {
+      "description": "Tomato Early blight detected on leaf.",
+      "treatment": "Apply appropriate fungicide/bactericide. Remove infected leaves.",
+      "prevention": "Use resistant varieties. Ensure good spacing and airflow."
+    },
+    "Tomato___Late_blight": {
+      "description": "Tomato Late blight detected on leaf.",
+      "treatment": "Apply appropriate fungicide/bactericide. Remove infected leaves.",
+      "prevention": "Use resistant varieties. Ensure good spacing and airflow."
+    },
+    "Tomato___Leaf_Mold": {
+      "description": "Tomato Leaf Mold detected on leaf.",
+      "treatment": "Apply appropriate fungicide/bactericide. Remove infected leaves.",
+      "prevention": "Use resistant varieties. Ensure good spacing and airflow."
+    },
+    "Tomato___Septoria_leaf_spot": {
+      "description": "Tomato Septoria leaf spot detected on leaf.",
+      "treatment": "Apply appropriate fungicide/bactericide. Remove infected leaves.",
+      "prevention": "Use resistant varieties. Ensure good spacing and airflow."
+    },
+    "Tomato___healthy": {
+      "description": "Plant is healthy — no disease detected!",
+      "treatment": "No treatment needed.",
+      "prevention": "Continue good agricultural practices."
+    }
+  }
+}

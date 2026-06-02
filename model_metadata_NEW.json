@@ -1,0 +1,77 @@
+{
+  "class_names": [
+    "Tomato___Bacterial_spot",
+    "Tomato___Early_blight",
+    "Tomato___Late_blight",
+    "Tomato___Leaf_Mold",
+    "Tomato___Septoria_leaf_spot",
+    "Tomato___healthy"
+  ],
+  "num_classes": 6,
+  "img_size": [
+    128,
+    128
+  ],
+  "training_samples": 6000,
+  "validation_samples": 600,
+  "batch_size": 32,
+  "epochs_trained": 24,
+  "final_train_accuracy": 0.8238333463668823,
+  "final_val_accuracy": 0.5266666412353516,
+  "best_val_accuracy": 0.5433333516120911,
+  "final_train_loss": 0.4932631552219391,
+  "final_val_loss": 2.742380142211914,
+  "training_date": "2026-05-25 21:08:45",
+  "model_file": "best_tomato_model_NEW.h5",
+  "augmentation_applied": true,
+  "disease_info": {
+    "Tomato___Bacterial_spot": {
+      "description": "Bacterial spot caused by Xanthomonas bacteria. Brown spots with yellow halos on leaves.",
+      "treatment": "Apply copper-based bactericides. Remove infected leaves. Avoid overhead irrigation.",
+      "prevention": "Use certified disease-free seeds. Rotate crops annually.",
+      "description_rw": "Iterwa na bagiteri ya Xanthomonas. Amabara yijimye afite inkombe z'umuhondo ku mababi.",
+      "treatment_rw": "Koresha imiti yica bagiteri ikoze mu muringa. Kuraho amababi arwaye. Irinde kuhira ubishushanya hejuru y'amababi.",
+      "prevention_rw": "Koresha imbuto zizewe zitagira indwara. Hinduranya ibihingwa buri mwaka."
+    },
+    "Tomato___Early_blight": {
+      "description": "Early blight caused by Alternaria solani fungus. Dark concentric rings on lower leaves.",
+      "treatment": "Apply fungicides (chlorothalonil or mancozeb). Remove infected foliage.",
+      "prevention": "Mulch soil. Ensure proper plant spacing for air circulation.",
+      "description_rw": "Iterwa n'agahumyo ka Alternaria solani. Amabara yijimye y'umuzenguruko ku mababi yo hasi.",
+      "treatment_rw": "Koresha imiti yica uduhumyo (chlorothalonil cyangwa mancozeb). Kuraho amababi yarwaye.",
+      "prevention_rw": "Sasa isaso mu murima. Tanga umwanya uhagije hagati y'ibihingwa kugira ngo umwuka utambuke neza."
+    },
+    "Tomato___Late_blight": {
+      "description": "Late blight caused by Phytophthora infestans. Water-soaked lesions, white mold on leaves.",
+      "treatment": "Apply systemic fungicides immediately. Remove all infected plant parts.",
+      "prevention": "Plant resistant varieties. Avoid wet foliage. Improve drainage.",
+      "description_rw": "Iterwa na Phytophthora infestans. Indwara igaragaza amabara yijimye, uruhumbu rwera ku mababi.",
+      "treatment_rw": "Koresha imiti yica uduhumyo mu maguru mashya. Kuraho ibice byose by'igihingwa byarwaye.",
+      "prevention_rw": "Hinga imbuto zihanganira indwara. Irinde ko amababi atoha. Kora uburyo bwiza bwo kuyobora amazi."
+    },
+    "Tomato___Leaf_Mold": {
+      "description": "Leaf mold caused by Fulvia fulva. Yellow patches on upper leaf, olive mold below.",
+      "treatment": "Improve ventilation. Apply fungicides. Remove heavily infected leaves.",
+      "prevention": "Maintain low humidity. Space plants adequately.",
+      "description_rw": "Iterwa n'agahumyo ka Fulvia fulva. Amabara y'umuhondo hejuru y'ikibabi, uruhumbu hasi yacyo.",
+      "treatment_rw": "Ongera uburyo umwuka utambuka. Koresha imiti yica uduhumyo. Kuraho amababi yarwaye cyane.",
+      "prevention_rw": "Irinde ububobere bwinshi. Tanga umwanya uhagije hagati y'ibihingwa."
+    },
+    "Tomato___Septoria_leaf_spot": {
+      "description": "Septoria leaf spot caused by Septoria lycopersici. Small circular spots with dark borders.",
+      "treatment": "Remove infected leaves. Apply copper fungicides or chlorothalonil.",
+      "prevention": "Avoid working with wet plants. Stake plants to improve airflow.",
+      "description_rw": "Iterwa n'agahumyo ka Septoria lycopersici. Utubara duto tw'uruziga dufite inkombe zijimye.",
+      "treatment_rw": "Kuraho amababi yarwaye. Koresha imiti yica uduhumyo cyangwa chlorothalonil.",
+      "prevention_rw": "Irinde gukora mu bihingwa bitose. Koresha imambo kugira ngo umwuka utambuke neza."
+    },
+    "Tomato___healthy": {
+      "description": "No disease detected. Your tomato plant appears healthy!",
+      "treatment": "No treatment needed.",
+      "prevention": "Continue good agricultural practices. Monitor regularly.",
+      "description_rw": "Nta ndwara yagaragaye. Igihingwa cyawe cy'inyanya kimeze neza!",
+      "treatment_rw": "Nta muti ukenewe.",
+      "prevention_rw": "Komeza ibikorwa byiza by'ubuhinzi. Bigenzure kenshi."
+    }
+  }
+}

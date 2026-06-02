@@ -1,0 +1,81 @@
+# Environment variables
+.env
+*.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# ML Models (large files - optional to include)
+*.h5
+*.model
+*.pkl
+*.joblib
+
+# Dataset (large files - keep structure but ignore images)
+Dataset/train/*/*.JPG
+Dataset/train/*/*.jpg
+Dataset/train/*/*.png
+Dataset/val/*/*.JPG
+Dataset/val/*/*.jpg  
+Dataset/val/*/*.png
+
+# Keep dataset structure
+!Dataset/train/*/
+!Dataset/val/*/
+
+# Node modules
+frontends/node_modules/
+frontends/build/
+frontends/.env
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp
